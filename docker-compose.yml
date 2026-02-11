@@ -1,0 +1,8 @@
+services:
+  web:
+    build:
+      context: ./myapp
+      dockerfile: Dockerfile
+    container_name: app
+    ports:
+      - "7000:7000"
